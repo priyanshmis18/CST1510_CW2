@@ -1,0 +1,7 @@
+ticket_id,created_date,category,priority,assigned_team,resolution_hours,status
+TIX-1,2026-11-03,Account Access,High,Identity Team,3.5,Closed
+TIX-2,2026-11-10,Wi-Fi Drop,Medium,Network Team,6.0,Closed
+TIX-3,2026-11-18,Printer Queue,Low,Campus IT,12.0,Open
+TIX-4,2026-11-24,App Crash,High,Desktop Team,4.2,In Progress
+TIX-5,2026-12-03,VPN Setup,Medium,Network Team,2.5,Closed
+TIX-6,2026-12-11,Password Reset,Low,Helpdesk,0.8,Closed

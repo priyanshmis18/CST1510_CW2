@@ -1,0 +1,7 @@
+model_id,model_name,provider,task_type,accuracy_pct,latency_ms,status
+AI-1,SupportBot-Mini,OpenAI,FAQ Routing,91.4,210,Active
+AI-2,LogGuard-v2,Groq,Alert Triage,88.0,145,Testing
+AI-3,DocSummarizer,Anthropic,Ticket Notes,93.2,390,Active
+AI-4,SpamFilter-Lite,Local,Email Check,95.1,40,Active
+AI-5,RouteBot-Pro,OpenAI,Call Sorting,89.7,180,Active
+AI-6,AnomalyWatch,Local,Log Scanning,84.5,95,Testing

@@ -1,0 +1,7 @@
+event_id,event_date,attack_type,severity,affected_system,status
+SEC-1,2026-11-02,Phishing,High,Mail Gateway,Resolved
+SEC-2,2026-11-09,Brute Force,Medium,VPN Portal,Investigating
+SEC-3,2026-11-15,Outdated Package,Low,Docs Server,Open
+SEC-4,2026-11-21,Malware Attempt,Critical,Finance Laptop,Contained
+SEC-5,2026-12-01,Suspicious Login,High,Admin Panel,Resolved
+SEC-6,2026-12-08,Port Scan,Low,Public Firewall,Open
